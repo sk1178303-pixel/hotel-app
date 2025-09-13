@@ -1,0 +1,293 @@
+a{
+    color: white;
+    text-decoration: none;
+}
+a:hover{
+    color: #B10400;
+    transition: 01s;
+}
+.text-brown{
+    color: #B10400 !important;
+}
+.book-btn{
+    background-color: #B10400;
+    border-radius: 0;
+    color: white;
+    transition: 0.5s;
+    padding: 10px 15px;
+    font-weight: 500;
+}
+.book-btn:hover{
+    color: white;
+    border: 2px solid #B10400;
+}
+.navbar .nav-link{
+    text-transform: uppercase;
+    font-weight: 500;
+    font-size: 14.5px;
+    color: white;
+    padding: 0px 20px !important;
+    transition: 0.4s;
+}
+.navbar .active{
+    color: #B10400 !important;
+}
+.navbar .nav-link:hover{
+    color: #B10400;
+}
+
+.navbar .cart-icon{
+    height: 35px;
+    width: 35px;
+    background-color: #B10400;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 1px solid #B10400;
+}
+.navbar .cart-icon:hover{
+    background-color: transparent;
+}
+
+.card-btn{
+    border: 1px solid black;
+    font-family:serif;
+    font-size:14px;
+}
+/* .card-btn:hover{
+    background-color: #B10400;
+    transition: 1s;
+    transform: scale(1.1);
+} */
+.card-btn{
+    background-color: transparent;
+    text-align: center;
+    width: 150px;
+    border: 1px solid black;
+    display: inline-block;
+    color: #333;
+    line-height: 25px;
+    font-size: 14px;
+    text-transform: uppercase;
+    z-index:2 ;
+    position: relative;
+}
+
+.card-btn:before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    border: 1px solid #333333;
+    transition: all 0.3s;
+}
+.card-btn:after{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    background-color: #B10400;
+    transition: all 0.3s;
+    opacity: 0;
+    transform: scale(1.1);
+}
+.card-btn:hover{
+    color: white;
+}
+.card-btn:hover:before{
+     opacity: 0;
+    transition: all 0.3s;
+}
+.card-btn:hover:after{
+    opacity: 1;
+
+}
+.ftlw{
+    padding-left: 15px;
+    padding:10px;
+}
+.ftlw:hover{
+    background-color: #B10400;
+    transition: 1s;
+    border: 2px solid #B10400;
+}
+
+.book-table{
+    background-image: url(../img/booking-table-bg.jpg.webp);
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.bg-brown{
+    background-color: #B10400 !important;
+    border-radius: 10px;
+}
+
+.popular-menu{
+   /* background-image: url(../img/popular_menu_bg.jpg.webp); */
+   background-size: cover;
+   background-repeat: no-repeat;
+}
+
+/* menu buttons */
+.menu-btn{
+   border-radius: 0;
+   border: 1px solid black;
+   margin: 0px 5px;
+   padding:4.5px 15px;
+   transition: 0.4s;
+   font-family: seria;
+   color: #000000;
+}
+.menu-btn:hover{
+    border: 1px solid white;
+    background-color: black;
+    color: white;
+}
+.menu-btn.active{
+    border: 1px solid white;
+    background-color: black;
+    color: white;
+}
+.menu-card{
+    border: 1px solid #B10400;
+}
+.menu-card h5{
+    font-family: 'Cantata One',serif;
+    font-size: 17px;
+}
+.menu-card p{
+    color: #333333;
+    text-align: left;
+}
+.read-more-btn{
+    border: 1px solid black;
+    border-radius: 0;
+    font-family: 'Cantata One',serif;
+}
+.read-more-btn:hover{
+    background-color: #B10400;
+    border-radius: 0;
+    transition: 1s;
+    color: white;
+}
+
+.main-footer h3{
+    font-family: 'Cantata One',serif;
+    text-transform: uppercase;
+    font-size: 22px;
+    font-weight: 500;
+    color: white;
+}
+.main-footer p{
+    color: white;
+    text-align: justify;
+    font-size: 15px;
+}
+.footer-icon a{
+    display: inline-block; 
+    height: 40px;
+    width: 40px;
+    background-color: white;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 40px;
+    margin-right: 10px;
+}
+.footer-icon a:hover{
+    background-color: #B10400 !important;
+}
+
+/* menu card slider */
+
+.card-bottom h4{
+    font-family: 'Cantata One',Serif;
+    color: white;
+    text-transform: uppercase;
+    font-size: 20px;
+    padding: 0px 30px;
+    transition: 0.4s;
+    }
+    .card-bottom a{
+        display: inline-block;
+        height: 45px;
+        width: 45px;
+        color: white;
+        border: 1px solid white;
+        /* border-radius: 50%; */
+        line-height: 45px;
+        margin: 5px;
+        transition: 0.4s;
+        border-radius: 0;
+    }
+    .card-bottom a:hover{
+        background-color: white;
+        color: #b10400;
+    }
+    .card-bottom-icon{
+        display: flex;
+        position: absolute;
+        bottom: -50px;
+        right: 18%;
+        opacity: 0;
+    }
+    .card:hover .card-bottom-icon{
+        opacity: 1;
+        transition: 0.5s;
+        transform: translateY(-65px);
+    }
+    .card:hover .card-bottom h4, .card:hover .card-bottom p{
+        opacity: 0;
+    }
+    /* card-top */
+    .card-top{
+        position: relative;
+        height: 300px;
+    }
+    .card-top-inner{
+        /* background-image: url(img/chef-1.jpg.webp); */
+        background-repeat: no-repeat;
+        background-size: cover;
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+    }
+    .card-top-outer{
+        background-color:rgb(0,0,0,0.7);
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        position: absolute;
+        transition: 0.4s;
+        opacity: 0;
+    }
+    .card:hover .card-top-outer{
+        opacity: 1;
+    }
+    .card-top-outer h4{
+        border: 1px solid #b10400;
+        text-transform: uppercase;
+        width: 80%;
+        padding: 7px;
+        margin: 13px auto;
+        color: white;
+        font-family: 'Cantata One',Serif;
+        font-size: 22px;
+    }
+    .card-hw{
+        height: 500px;
+        width: 270px;
+    }
+    .card-bottom-icon a{
+        border-radius: 50%;
+    }
